@@ -1,7 +1,7 @@
 # Binaries & build artifacts
 bin/
-pq-tls-proxy
-pq-dot-proxy
+/pq-tls-proxy
+/pq-dot-proxy
 *.out
 
 # Local keys / certificates (never commit private material)
