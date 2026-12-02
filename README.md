@@ -1,13 +1,19 @@
-# Ubuntu Post-Quantum Cryptography (PQC) Migration Toolkit & NSA CNSA 2.0 Playbook
+<p align="center">
+  <img src="assets/logo.jpg" alt="Ubuntu PQC — ML-KEM • TLS 1.3 • CNSA 2.0" width="880" />
+</p>
 
-[![Release](https://img.shields.io/github/v/release/danindiana/ubuntu-pqc-nsa-migration?style=flat-square&color=blue)](https://github.com/danindiana/ubuntu-pqc-nsa-migration/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
-[![Standards: NIST FIPS 203/204/205](https://img.shields.io/badge/NIST-FIPS%20203%20%7C%20204%20%7C%20205-0b5394?style=flat-square)](https://csrc.nist.gov/projects/post-quantum-cryptography)
-[![Guidance: NSA CNSA 2.0](https://img.shields.io/badge/NSA-CNSA%202.0%20Aligned-1f4e79?style=flat-square)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-[![TLS 1.3: X25519MLKEM768](https://img.shields.io/badge/TLS%201.3-X25519MLKEM768-2e7d32?style=flat-square)](#architecture-overview)
-[![SSH KEX: sntrup761x25519](https://img.shields.io/badge/SSH%20KEX-sntrup761x25519%20%E2%86%92%20ML--KEM-2e7d32?style=flat-square)](#p0-immediate-openssh--nginx-hardening)
-[![Go: 1.25+ Zero-Dep](https://img.shields.io/badge/Go-1.25%2B%20Stdlib%20Only-00ADD8?style=flat-square&logo=go&logoColor=white)](cmd/)
-[![Target OS: Ubuntu 22.04 → 26.04 LTS](https://img.shields.io/badge/Ubuntu-22.04%20LTS%20%E2%86%92%2026.04%20LTS-E95420?style=flat-square&logo=ubuntu&logoColor=white)](docs/MIGRATION_PLAN.md)
+<h1 align="center">Ubuntu Post-Quantum Cryptography (PQC) Migration Toolkit &amp; NSA CNSA 2.0 Playbook</h1>
+
+<p align="center">
+  <a href="https://github.com/danindiana/ubuntu-pqc-nsa-migration/releases"><img src="https://img.shields.io/github/v/release/danindiana/ubuntu-pqc-nsa-migration?style=flat-square&color=blue" alt="Release" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License: MIT" /></a>
+  <a href="https://csrc.nist.gov/projects/post-quantum-cryptography"><img src="https://img.shields.io/badge/NIST-FIPS%20203%20%7C%20204%20%7C%20205-0b5394?style=flat-square" alt="NIST FIPS 203/204/205" /></a>
+  <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"><img src="https://img.shields.io/badge/NSA-CNSA%202.0%20Aligned-1f4e79?style=flat-square" alt="NSA CNSA 2.0 Aligned" /></a>
+  <a href="#architecture-overview"><img src="https://img.shields.io/badge/TLS%201.3-X25519MLKEM768-2e7d32?style=flat-square" alt="TLS 1.3 X25519MLKEM768" /></a>
+  <a href="#p0-immediate-openssh--nginx-hardening"><img src="https://img.shields.io/badge/SSH%20KEX-sntrup761x25519%20%E2%86%92%20ML--KEM-2e7d32?style=flat-square" alt="SSH KEX" /></a>
+  <a href="cmd/"><img src="https://img.shields.io/badge/Go-1.25%2B%20Stdlib%20Only-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go 1.25+ Stdlib Only" /></a>
+  <a href="docs/MIGRATION_PLAN.md"><img src="https://img.shields.io/badge/Ubuntu-22.04%20LTS%20%E2%86%92%2026.04%20LTS-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu 22.04 to 26.04 LTS" /></a>
+</p>
 
 A practical, production-tested **Post-Quantum Cryptography (PQC)** audit, migration playbook, and zero-dependency Go 1.25+ daemon toolkit built in response to the **December 2, 2026 NSA Advisory** (*"NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"*, [Article 4662430](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), and companion guidance *"Immediate Actions to Push Toward Post-Quantum"*).
 
