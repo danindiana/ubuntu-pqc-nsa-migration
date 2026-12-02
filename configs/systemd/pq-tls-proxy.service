@@ -1,0 +1,24 @@
+[Unit]
+Description=Post-Quantum TLS 1.3 (X25519MLKEM768) Terminator for Nginx
+After=network-online.target nginx.service
+Wants=nginx.service
+
+[Service]
+Type=simple
+User=www-data
+Group=ssl-cert
+ExecStart=/usr/local/sbin/pq-tls-proxy -cert /etc/ssl/certs/server.crt -key /etc/ssl/private/server.key
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=always
+RestartSec=2
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadOnlyPaths=/etc/ssl/certs /etc/ssl/private
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

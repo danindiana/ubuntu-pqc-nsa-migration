@@ -1,0 +1,17 @@
+# Binaries & build artifacts
+bin/
+pq-tls-proxy
+pq-dot-proxy
+*.out
+
+# Local keys / certificates (never commit private material)
+*.key
+*.pem
+*.crt
+*.p12
+*.bak*
+
+# OS / editor noise
+.DS_Store
+*~
+*.swp
